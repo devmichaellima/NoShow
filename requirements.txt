@@ -1,0 +1,6 @@
+pandas
+plotly
+openpyxl
+ipython
+pywin32
+kaleido
